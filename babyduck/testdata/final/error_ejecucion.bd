@@ -1,0 +1,10 @@
+program errores;
+var a, b : int;
+
+main {
+    print("Dame dos numeros:");
+    read(a);
+    read(b);
+    print("a / b =", a / b);
+}
+end

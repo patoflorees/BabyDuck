@@ -1,0 +1,15 @@
+program dobles;
+var a, b : int;
+    a : float;
+
+void f(x : int) [
+    var x : int;
+    {
+        x = 1;
+    }
+];
+
+main {
+    a = 1;
+}
+end

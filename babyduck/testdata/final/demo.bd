@@ -1,0 +1,37 @@
+program demo;
+var n, i, suma : int;
+    prom : float;
+
+int fact(k : int) [
+    {
+        if (k < 2) fact = 1; else fact = k * fact(k - 1);;
+    }
+];
+
+void tabla(m : int) [
+    var j : int;
+    {
+        j = 1;
+        while (j < 4) do [
+            print(m, "x", j, "=", m * j);
+            j = j + 1;
+        ];
+    }
+];
+
+main {
+    print("Dame un numero:");
+    read(n);
+    print(n, "! =", fact(n));
+    tabla(n);
+    suma = 0;
+    i = 1;
+    while (i < n + 1) do [
+        suma = suma + i;
+        i = i + 1;
+    ];
+    prom = suma / (n * 1.0);
+    print("Suma de 1 a", n, "=", suma, "Promedio:", prom);
+    if (suma > 10) print("La suma es mayor que 10"); else print("La suma no pasa de 10");;
+}
+end

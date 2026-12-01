@@ -1,0 +1,43 @@
+program fibonacci;
+var n : int;
+
+int fibRec(k : int) [
+    {
+        if (k < 2) fibRec = k; else fibRec = fibRec(k - 1) + fibRec(k - 2);;
+    }
+];
+
+int fibIter(k : int) [
+    var a, b, t, j : int;
+    {
+        a = 0;
+        b = 1;
+        j = 0;
+        while (j < k) do [
+            t = a + b;
+            a = b;
+            b = t;
+            j = j + 1;
+        ];
+        fibIter = a;
+    }
+];
+
+void serie(k : int) [
+    var j : int;
+    {
+        j = 0;
+        while (j < k + 1) do [
+            print("fib", j, "=", fibRec(j));
+            j = j + 1;
+        ];
+    }
+];
+
+main {
+    print("Hasta que termino de Fibonacci?");
+    read(n);
+    serie(n);
+    print("Recursivo:", fibRec(n), "Iterativo:", fibIter(n));
+}
+end

@@ -1,0 +1,31 @@
+program funciones;
+var n, res : int;
+    prom : float;
+
+int cuadrado(x : int) [
+    {
+        cuadrado = x * x;
+    }
+];
+
+float promedio(a : int, b : int) [
+    var s : int;
+    {
+        s = a + b;
+        promedio = s / 2.0;
+    }
+];
+
+void muestra(v : int) [
+    {
+        print("valor:", v);
+    }
+];
+
+main {
+    n = 4;
+    res = cuadrado(n) + 1;
+    prom = promedio(n, res);
+    muestra(cuadrado(res - n));
+}
+end

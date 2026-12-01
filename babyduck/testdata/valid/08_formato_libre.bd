@@ -1,0 +1,1 @@
+program    compacto ; var x:int; main{x=1;print(x,"ok");read(x);} end

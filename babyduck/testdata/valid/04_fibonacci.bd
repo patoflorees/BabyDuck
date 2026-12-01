@@ -1,0 +1,16 @@
+program fibo;
+var a, b, t, i, limite : int;
+main {
+    a = 0;
+    b = 1;
+    i = 0;
+    limite = 15;
+    while (i < limite) do [
+        print(a);
+        t = a + b;
+        a = b;
+        b = t;
+        i = i + 1;
+    ];
+}
+end

@@ -1,0 +1,7 @@
+program p;
+var x : int;
+main {
+    x = 1
+    print(x);
+}
+end

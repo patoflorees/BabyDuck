@@ -1,0 +1,16 @@
+program nodecl;
+var a : int;
+
+void f(p : int) [
+    var local : int;
+    {
+        local = p + 1;
+    }
+];
+
+main {
+    a = local;
+    read(b);
+    g(a);
+}
+end

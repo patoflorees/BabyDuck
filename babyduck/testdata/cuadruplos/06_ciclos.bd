@@ -1,0 +1,13 @@
+program ciclos;
+var i, suma : int;
+main {
+    i = 1;
+    suma = 0;
+    while (i < 11) do [
+        suma = suma + i;
+        if (i > 5) print(i);;
+        i = i + 1;
+    ];
+    print("Suma:", suma);
+}
+end

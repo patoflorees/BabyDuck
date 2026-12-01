@@ -1,0 +1,21 @@
+program factorial;
+var n, i, f : int;
+
+void fact(num : int) [
+    var k, r : int;
+    {
+        k = 1;
+        r = 1;
+        while (k < num + 1) do [
+            r = r * k;
+            k = k + 1;
+        ];
+        print("factorial =", r);
+    }
+];
+
+main {
+    read(n);
+    if (n < 0) print("n debe ser positivo"); else fact(n);;
+}
+end

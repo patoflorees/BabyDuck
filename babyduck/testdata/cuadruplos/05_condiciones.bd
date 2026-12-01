@@ -1,0 +1,11 @@
+program condiciones;
+var a, b, mayor : int;
+main {
+    read(a);
+    read(b);
+    if (a > b) mayor = a; else mayor = b;;
+    if (mayor != 0) [
+        print("El mayor es", mayor);
+    ];
+}
+end

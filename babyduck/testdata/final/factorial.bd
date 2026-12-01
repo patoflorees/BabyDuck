@@ -1,0 +1,36 @@
+program factorial;
+var n, i : int;
+
+int factRec(k : int) [
+    {
+        if (k < 2) factRec = 1; else factRec = k * factRec(k - 1);;
+    }
+];
+
+int factIter(k : int) [
+    var r, j : int;
+    {
+        r = 1;
+        j = 2;
+        while (j < k + 1) do [
+            r = r * j;
+            j = j + 1;
+        ];
+        factIter = r;
+    }
+];
+
+main {
+    print("Factorial de que numero?");
+    read(n);
+    if (n < 0) print("El numero debe ser positivo"); else [
+        print("Recursivo:", factRec(n));
+        print("Iterativo:", factIter(n));
+        i = 0;
+        while (i < n + 1) do [
+            print(i, "! =", factRec(i));
+            i = i + 1;
+        ];
+    ];
+}
+end

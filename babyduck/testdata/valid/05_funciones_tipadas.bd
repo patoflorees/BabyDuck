@@ -1,0 +1,31 @@
+program funciones;
+var x, y : int;
+    z : float;
+
+int suma(a : int, b : int) [
+    var r : int;
+    {
+        r = a + b;
+        suma = r;
+    }
+];
+
+float mitad(v : float) [
+    {
+        mitad = v / 2.0;
+    }
+];
+
+void saluda() [
+    {
+        print("hola");
+    }
+];
+
+main {
+    x = suma(2, 3) * 4;
+    z = mitad(x + 0.5);
+    y = suma(suma(1, 2), -x);
+    saluda();
+}
+end

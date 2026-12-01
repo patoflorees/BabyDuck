@@ -1,0 +1,12 @@
+program saludo;
+var
+    a, b, c : int;
+    promedio : float;
+main {
+    a = 10;
+    b = 20;
+    c = 30;
+    promedio = (a + b + c) / 3.0;
+    print("El promedio es", promedio);
+}
+end

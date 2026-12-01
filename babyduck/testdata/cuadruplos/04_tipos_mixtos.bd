@@ -1,0 +1,12 @@
+program mixtos;
+var i, j : int;
+    x, y : float;
+main {
+    i = -3;
+    j = -i * 2;
+    x = i;
+    y = x / j + 0.5;
+    x = -y;
+    print(i + x, -y);
+}
+end

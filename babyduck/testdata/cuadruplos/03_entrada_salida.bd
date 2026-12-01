@@ -1,0 +1,12 @@
+program entradasalida;
+var base, altura : int;
+    area : float;
+main {
+    print("Base y altura:");
+    read(base);
+    read(altura);
+    area = base * altura / 2.0;
+    print("El area es", area);
+    print("Doble:", area * 2, "Mayor que 10:", area > 10);
+}
+end
